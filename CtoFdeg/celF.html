@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cel to fahren</title>
+    <link rel="stylesheet" href="./celF.css">
+</head>
+<body>
+    <div class="con">
+        <div class="box">
+            <h1>cel to fahren</h1>
+            <input type="text" name="cel" id="input" placeholder="celcius">
+            <button type="submit" onclick="convert()">Fahrenheit</button>
+            <div id="result"></div>
+        </div>
+    </div>
+    <script>
+        function convert(){
+            const cal=Number(document.getElementById("input").value)
+            const fahren=(cal*1.8) + 32
+            const result=document.getElementById("result")
+            result.innerHTML=fahren
+        }
+    </script>
+</body>
+</html>

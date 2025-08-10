@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>current-Bill</title>
+    <link rel="stylesheet" href="./bill.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>Bill Amount</h1>
+            <input type="text" name="" id="input" placeholder="Enter Unit">
+            <button type="submit" onclick="amount()">calculate</button>
+            <div id="result">
+
+            </div>
+        </div>
+    </div>
+    <script>
+        function amount(){
+                let num=Number(document.getElementById("input").value)
+                let unit=0
+                if(num<=50){
+                    unit=num*0.75
+                }
+                else if(num>50 && num<=100)
+                {
+                    unit=(num-50)*1.00 + 37.5
+                }
+                else if(num>100 && num<=200){
+                    unit=(num-100)*1.30 + 87.5
+                }
+                else{
+                    unit=num*1.50
+                }
+                let result=document.getElementById("result")
+                result.innerHTML= "Rs. "+ unit +"/unit"
+        }
+    </script>
+</body>
+</html>

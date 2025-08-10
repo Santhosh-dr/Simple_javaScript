@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FD calculate</title>
+    <link rel="stylesheet" href="./fdcalculate.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>FD calculate</h1>
+            <input type="text" name="" id="input" placeholder="Enter Month">
+            <button type="submit" onclick="calculate()">calculate</button>
+            <div id="result">
+
+            </div>
+        </div>
+    </div>
+    <script>
+        function calculate(){
+            let month=Number(document.getElementById("input").value)
+            let rate=0
+            if(month<3)
+                rate=5
+            else if(month<=3 && month>=6)
+                rate=6.5
+            else if(month<=10)
+                rate=6.8
+            else
+                rate=7
+
+            let result=document.getElementById("result")
+            result.innerHTML=rate +" interest rate"
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>words</title>
+    <link rel="stylesheet" href="word.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>Calculate words</h1>
+                <textarea name="" id="input" placeholder="type..."></textarea>
+                <button type="submit" onclick="word()">Calculate</button>
+            <div id="result"></div>
+        </div>
+    </div>
+    <script>
+       function word(){
+            let str=document.getElementById("input").value
+            let value=str.length
+            const result=document.getElementById("result")
+            result.innerHTML=value + " letters"
+       }
+    </script>
+</body>
+</html>

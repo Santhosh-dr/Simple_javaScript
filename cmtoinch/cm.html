@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cm to Inch</title>
+    <link rel="stylesheet" href="cm.css">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>Cm to Inches</h1>
+
+                <input type="text" name="getvalue" id="input" placeholder="cm">
+            <button type="submit" onclick="convert()">cm to inches</button>
+            <div id="result"></div>
+        </div>
+    </div>
+    <script>
+        function convert(){
+            const cm=Number(document.getElementById("input").value)
+            const inch=cm/2.54
+            const result=document.getElementById("result")
+            result.innerHTML=inch.toFixed(2)
+        }
+    </script>
+</body>
+</html>
